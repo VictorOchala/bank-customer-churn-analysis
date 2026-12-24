@@ -1,0 +1,22 @@
+dimension,segment,customers,churned,retained,churn_rate_percent
+Overall,All customers,10000,2037,7963,20.37
+Country,France,5014,810,4204,16.15
+Country,Germany,2509,814,1695,32.44
+Country,Spain,2477,413,2064,16.67
+Age group,18-29,1641,124,1517,7.56
+Age group,30-39,4346,473,3873,10.88
+Age group,40-49,2618,806,1812,30.79
+Age group,50-59,869,487,382,56.04
+Age group,60+,526,147,379,27.95
+Activity,Active,5151,735,4416,14.27
+Activity,Inactive,4849,1302,3547,26.85
+Products,1,5084,1409,3675,27.71
+Products,2,4590,348,4242,7.58
+Products,3,266,220,46,82.71
+Products,4,60,60,0,100.00
+Country / activity,France / Active,2591,298,2293,11.50
+Country / activity,France / Inactive,2423,512,1911,21.13
+Country / activity,Germany / Active,1248,296,952,23.72
+Country / activity,Germany / Inactive,1261,518,743,41.08
+Country / activity,Spain / Active,1312,141,1171,10.75
+Country / activity,Spain / Inactive,1165,272,893,23.35

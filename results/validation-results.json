@@ -1,0 +1,46 @@
+{
+  "status": "PASS (offline checks only)",
+  "source_rows": {
+    "customer": 10001,
+    "account": 10002,
+    "reference": 10000
+  },
+  "audit": {
+    "customer_duplicate_rows": 1,
+    "account_duplicate_rows": 2,
+    "missing_age": 3,
+    "missing_surname": 3,
+    "invalid_salary": 3,
+    "nonstandard_france_raw_rows": 3274,
+    "raw_card_matches_activity": 10000,
+    "card_reference_mismatches": 4992
+  },
+  "reconciled_field_values": 130000,
+  "embedded_sql_rows_matched": 30003,
+  "balances": {
+    "churned_customer_balance": "185588094.63",
+    "total_customer_balance": "764858892.88"
+  },
+  "pbix": {
+    "page": "Customer Churn Overview",
+    "visual_types": {
+      "clusteredColumnChart": 2,
+      "donutChart": 1,
+      "cardVisual": 4,
+      "textbox": 3,
+      "slicer": 3,
+      "clusteredBarChart": 1
+    },
+    "referenced_measures": [
+      "Age Group Colour",
+      "Churn Rate",
+      "Churned Customers",
+      "Country Colour",
+      "Product Colour",
+      "Retention Rate",
+      "Total Customers"
+    ],
+    "sha256": "0724d532b187ef9485dc8a259d0a239c258e9aff937e5152aa819bf9f0efebd5"
+  },
+  "limitations": "No live SQL execution, DAX expression extraction or Power BI refresh/render test."
+}

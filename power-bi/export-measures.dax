@@ -1,0 +1,9 @@
+EVALUATE
+SELECTCOLUMNS(
+    INFO.VIEW.MEASURES(),
+    "Home table", [Table],
+    "Measure", [Name],
+    "DAX formula", [Expression],
+    "State", [State]
+)
+ORDER BY [Home table], [Measure]

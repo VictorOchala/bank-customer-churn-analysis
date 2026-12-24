@@ -1,0 +1,14 @@
+# Local working files and credentials
+.env
+.env.*
+*.pfx
+*.pem
+*.bak
+*.mdf
+*.ldf
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
+.DS_Store
+__pycache__/

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" role="img" aria-labelledby="title desc">
+<title id="title">Observed churn rates by country and activity</title>
+<desc id="desc">Germany 32.44%, Spain 16.67%, France 16.15%, inactive 26.85%, active 14.27%, Germany inactive 41.08%. Overall 20.37%.</desc>
+<rect width="920" height="440" rx="14" fill="#0f172a"/>
+<g font-family="Arial, sans-serif">
+<text x="28" y="36" fill="#f8fafc" font-size="23" font-weight="bold">Where is churn concentrated?</text>
+<text x="28" y="61" fill="#cbd5e1" font-size="13">Observed customer churn rate | independently calculated from 10,000 records</text>
+<line x1="248" x2="248" y1="90" y2="358" stroke="#334155" stroke-width="1"/><text x="248" y="378" text-anchor="middle" font-size="11" fill="#cbd5e1">0%</text>
+<line x1="368" x2="368" y1="90" y2="358" stroke="#334155" stroke-width="1"/><text x="368" y="378" text-anchor="middle" font-size="11" fill="#cbd5e1">10%</text>
+<line x1="488" x2="488" y1="90" y2="358" stroke="#334155" stroke-width="1"/><text x="488" y="378" text-anchor="middle" font-size="11" fill="#cbd5e1">20%</text>
+<line x1="608" x2="608" y1="90" y2="358" stroke="#334155" stroke-width="1"/><text x="608" y="378" text-anchor="middle" font-size="11" fill="#cbd5e1">30%</text>
+<line x1="728" x2="728" y1="90" y2="358" stroke="#334155" stroke-width="1"/><text x="728" y="378" text-anchor="middle" font-size="11" fill="#cbd5e1">40%</text>
+<line x1="848" x2="848" y1="90" y2="358" stroke="#334155" stroke-width="1"/><text x="848" y="378" text-anchor="middle" font-size="11" fill="#cbd5e1">50%</text>
+<text x="28" y="117" fill="#f8fafc" font-size="14">Germany</text><rect x="248" y="100" width="389.28" height="24" rx="4" fill="#fb7185"/><text x="645.28" y="117" fill="#f8fafc" font-size="13" font-weight="bold">32.44%</text>
+<text x="28" y="159" fill="#f8fafc" font-size="14">Spain</text><rect x="248" y="142" width="200.04" height="24" rx="4" fill="#2dd4bf"/><text x="456.04" y="159" fill="#f8fafc" font-size="13" font-weight="bold">16.67%</text>
+<text x="28" y="201" fill="#f8fafc" font-size="14">France</text><rect x="248" y="184" width="193.80" height="24" rx="4" fill="#2dd4bf"/><text x="449.80" y="201" fill="#f8fafc" font-size="13" font-weight="bold">16.15%</text>
+<text x="28" y="253" fill="#f8fafc" font-size="14">Inactive</text><rect x="248" y="236" width="322.20" height="24" rx="4" fill="#2dd4bf"/><text x="578.20" y="253" fill="#f8fafc" font-size="13" font-weight="bold">26.85%</text>
+<text x="28" y="295" fill="#f8fafc" font-size="14">Active</text><rect x="248" y="278" width="171.24" height="24" rx="4" fill="#2dd4bf"/><text x="427.24" y="295" fill="#f8fafc" font-size="13" font-weight="bold">14.27%</text>
+<text x="28" y="337" fill="#f8fafc" font-size="14">Germany · Inactive</text><rect x="248" y="320" width="492.96" height="24" rx="4" fill="#fb7185"/><text x="748.96" y="337" fill="#f8fafc" font-size="13" font-weight="bold">41.08%</text>
+<line x1="492.44" x2="492.44" y1="87" y2="358" stroke="#f8fafc" stroke-dasharray="5 5" stroke-width="1.5" opacity=".85"/>
+<line x1="28" x2="57" y1="408" y2="408" stroke="#f8fafc" stroke-dasharray="5 5" stroke-width="1.5"/><text x="65" y="412" font-size="12" fill="#cbd5e1">Overall churn: 20.37%</text>
+<text x="890" y="412" text-anchor="end" font-size="12" fill="#94a3b8">Source: Maven Analytics practice dataset</text>
+</g></svg>
